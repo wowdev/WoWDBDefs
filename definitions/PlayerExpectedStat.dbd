@@ -5,7 +5,7 @@ int<ChrClasses::ID> ClassID?
 int ContentSetID?
 int BaseMana? // PLAYER_EXPECTED_STAT 0, 0 for classes without mana
 int HPPerStamina? // PLAYER_EXPECTED_STAT 1
-int Field_1_60_1_69876_006? // PLAYER_EXPECTED_STAT 2
+int BaseItemLevel? // PLAYER_EXPECTED_STAT 2 base item level for a given level, used by GetArmorEffectiveness
 float CritPerAgility? // PLAYER_EXPECTED_STAT 14, also used by Dodge Per Agility calculation
 float SpellCritPerIntellect? // PLAYER_EXPECTED_STAT 16, used by GetSpellCritChanceFromStat
 
@@ -18,6 +18,6 @@ ClassID<32>
 ContentSetID<32>
 BaseMana<32>
 HPPerStamina<32>
-Field_1_60_1_69876_006<32>
+BaseItemLevel<32>
 CritPerAgility
 SpellCritPerIntellect
