@@ -5,12 +5,7 @@ int<Spell::ID> SpellID
 int Threshold
 int<ChrSpecialization::ID> ChrSpecID
 int<TraitSubTree::ID> TraitSubTreeID?
-int Field_12_2_0_71269_000?
-int Field_12_2_0_71269_001?
-int Field_12_2_0_71269_002?
-int Field_12_2_0_71269_003?
 int Field_12_2_0_71269_004?
-int Field_12_2_0_71269_005?
 
 BUILD 6.0.1.18179
 $id$ID<32>
@@ -168,9 +163,9 @@ $noninline,relation$ItemSetID<32>
 LAYOUT DE17A2C3
 BUILD 12.2.0.71269
 $noninline,id$ID<32>
-Field_12_2_0_71269_000<u16>
-Field_12_2_0_71269_001<u32>
-Field_12_2_0_71269_002<u16>
-Field_12_2_0_71269_003<u8>
+ChrSpecID<u16>
+SpellID<u32>
+TraitSubTreeID<u16>
+Threshold<u8>
 Field_12_2_0_71269_004<u32>
-$noninline,relation$Field_12_2_0_71269_005<32>
+$noninline,relation$ItemSetID<32>
