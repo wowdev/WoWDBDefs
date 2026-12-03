@@ -3,9 +3,6 @@ int ID
 int MilestoneSeason?
 int<Achievement::ID> AllianceAchievementID?
 int<Achievement::ID> HordeAchievementID?
-int Field_12_2_0_71269_000?
-int Field_12_2_0_71269_001?
-int Field_12_2_0_71269_002?
 int Field_12_2_0_71269_003?
 
 LAYOUT C8DCB4C5, CEFB693B
@@ -111,7 +108,7 @@ HordeAchievementID<32>
 LAYOUT 42A53DCB
 BUILD 12.2.0.71269
 $noninline,id$ID<32>
-Field_12_2_0_71269_000<32>
-Field_12_2_0_71269_001<32>
-Field_12_2_0_71269_002<32>
+MilestoneSeason<32>
+AllianceAchievementID<32>
+HordeAchievementID<32>
 Field_12_2_0_71269_003<32>

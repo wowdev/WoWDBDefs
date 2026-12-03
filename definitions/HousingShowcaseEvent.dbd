@@ -1,14 +1,14 @@
 COLUMNS
 int ID
-locstring Field_12_2_0_71269_000_lang?
-locstring Field_12_2_0_71269_001_lang?
+locstring Title_lang?
+locstring Description_lang?
 int Field_12_2_0_71269_002?
 int Field_12_2_0_71269_003?
 
 LAYOUT 1FFD9794
 BUILD 12.2.0.71269
 $noninline,id$ID<32>
-Field_12_2_0_71269_000_lang
-Field_12_2_0_71269_001_lang
+Title_lang
+Description_lang
 Field_12_2_0_71269_002<32>
 Field_12_2_0_71269_003<u8>

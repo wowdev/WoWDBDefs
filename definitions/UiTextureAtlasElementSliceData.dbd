@@ -6,13 +6,6 @@ int Top?
 int Right?
 int Bottom?
 int SliceMode?
-int Field_12_2_0_71269_000?
-int Field_12_2_0_71269_001?
-int Field_12_2_0_71269_002?
-int Field_12_2_0_71269_003?
-int Field_12_2_0_71269_004?
-int Field_12_2_0_71269_005?
-int Field_12_2_0_71269_006?
 int Field_12_2_0_71269_007?
 
 LAYOUT BAAE8FF5
@@ -101,11 +94,11 @@ SliceMode<u8>
 
 LAYOUT A37C55FB
 BUILD 12.2.0.71269
-$id$Field_12_2_0_71269_000<32>
-Field_12_2_0_71269_001<32>
-Field_12_2_0_71269_002<32>
-Field_12_2_0_71269_003<32>
-Field_12_2_0_71269_004<32>
-Field_12_2_0_71269_005<32>
-Field_12_2_0_71269_006<u8>
+$id$ID<32>
+UiTextureAtlasElementID<32>
+Left<32>
+Top<32>
+Right<32>
+Bottom<32>
+SliceMode<u8>
 Field_12_2_0_71269_007<u8>
