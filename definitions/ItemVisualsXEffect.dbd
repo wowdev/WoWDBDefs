@@ -6,6 +6,13 @@ int<SpellVisualKit::ID> SpellVisualKitID?
 int<FileData::ID> AttachmentModelFileID?
 int<ItemVisuals::ID> ItemVisualsID?
 float Scale?
+int Field_12_2_0_71269_000?
+int Field_12_2_0_71269_001?
+int Field_12_2_0_71269_002?
+int Field_12_2_0_71269_003?
+float Field_12_2_0_71269_004?
+int Field_12_2_0_71269_005?
+int Field_12_2_0_71269_006?
 
 LAYOUT C819EA7E, 9DEA5E99
 BUILD 8.3.0.32044, 8.3.0.32151, 8.3.0.32203, 8.3.0.32218, 8.3.0.32272, 8.3.0.32414, 8.3.0.32489
@@ -123,3 +130,14 @@ SpellVisualKitID<32>
 AttachmentModelFileID<32>
 Scale
 $noninline,relation$ItemVisualsID<32>
+
+LAYOUT 5D66CE7C
+BUILD 12.2.0.71269
+$noninline,id$ID<32>
+Field_12_2_0_71269_000<8>
+Field_12_2_0_71269_001<8>
+Field_12_2_0_71269_002<32>
+Field_12_2_0_71269_003<32>
+Field_12_2_0_71269_004
+Field_12_2_0_71269_005<32>
+$noninline,relation$Field_12_2_0_71269_006<32>

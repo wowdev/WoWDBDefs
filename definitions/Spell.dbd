@@ -144,6 +144,10 @@ int Field_4_0_0_12232_046?
 int Field_4_0_0_11927_106?
 int Field_4_0_0_11927_107?
 int Field_4_0_0_11927_108?
+locstring Field_12_2_0_71269_000_lang?
+locstring Field_12_2_0_71269_001_lang?
+locstring Field_12_2_0_71269_002_lang?
+locstring Field_12_2_0_71269_003_lang?
 
 BUILD 0.5.3.3368
 $id$ID<32>
@@ -3381,3 +3385,11 @@ $noninline,id$ID<32>
 NameSubtext_lang
 Description_lang
 AuraDescription_lang
+
+LAYOUT AF96561F
+BUILD 12.2.0.71269
+$noninline,id$ID<32>
+Field_12_2_0_71269_000_lang
+Field_12_2_0_71269_001_lang
+Field_12_2_0_71269_002_lang
+Field_12_2_0_71269_003_lang
