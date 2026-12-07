@@ -23,8 +23,6 @@ int Field_0_5_5_3494_012? // only set on [Plate Mail] in 0.5.5
 locstring AbilityVerb_lang?
 locstring AbilityAllVerb_lang?
 int RaceMasks?
-int Field_5_5_4_67090_013?
-int Field_5_5_4_67090_014?
 
 BUILD 0.5.3.3368
 $id$ID<32>
@@ -324,8 +322,8 @@ Flags<32>
 NumSkillUps<8>
 UniqueBit<16>
 TradeSkillCategoryID<16>
-Field_5_5_4_67090_013<16>
-Field_5_5_4_67090_014<32>[2]
+SkillupSkillLineID<16>
+CharacterPoints<32>[2]
 RaceMask<32>[2]
 
 BUILD 6.0.1.18179
@@ -648,5 +646,5 @@ NumSkillUps<8>
 UniqueBit<16>
 TradeSkillCategoryID<16>
 SkillupSkillLineID<16>
-Field_5_5_4_67090_014<32>[2]
+CharacterPoints<32>[2]
 RaceMasks<32>[2]
