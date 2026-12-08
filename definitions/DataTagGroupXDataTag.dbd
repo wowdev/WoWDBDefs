@@ -2,6 +2,9 @@ COLUMNS
 int ID
 int DataTagGroupID?
 int DataTag?
+int Field_12_2_0_71330_000?
+int Field_12_2_0_71330_001?
+int Field_12_2_0_71330_002?
 
 LAYOUT 62484461
 BUILD 12.2.0.71269
@@ -23,3 +26,9 @@ BUILD 1.15.9.68808, 1.15.9.68940, 1.15.9.69109, 1.15.9.69547, 1.15.9.69722, 1.15
 $noninline,id$ID<32>
 $relation$DataTagGroupID<32>
 DataTag<32>
+
+LAYOUT 721C98FD
+BUILD 12.2.0.71330
+$id$Field_12_2_0_71330_000<32>
+$relation$Field_12_2_0_71330_001<32>
+Field_12_2_0_71330_002<32>
