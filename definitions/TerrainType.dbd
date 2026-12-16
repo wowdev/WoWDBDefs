@@ -2,8 +2,8 @@ COLUMNS
 int ID
 int TerrainID
 string TerrainDesc
-int FootstepSprayRun
-int FootstepSprayWalk
+int<SpellVisualEffectName::ID> FootstepSprayRun
+int<SpellVisualEffectName::ID> FootstepSprayWalk
 int<TerrainTypeSounds::ID> SoundID
 int Flags
 
