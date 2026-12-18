@@ -129,6 +129,7 @@ ENUM ExtraAbilityInfo::LabelID LabelName
 ENUM ExpectedStat::ExpansionID ExpectedStatExpansionID
 ENUM GameObjectLabel::LabelID LabelName
 ENUM GameObjects::TypeID GameObjectType
+ENUM Cfg_GameRules::ID GameRule
 ENUM GarrAbilityEffect::AbilityAction GarrAbilityAction
 ENUM GarrAbilityEffect::AbilityTargetType GarrAbilityTargetType
 ENUM GarrAutoCombatant::Role GarrAutoCombatantRole
