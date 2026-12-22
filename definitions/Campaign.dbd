@@ -14,20 +14,7 @@ int<PlayerCondition::ID> Stalled?
 int DisplayPriority?
 int<PlayerCondition::ID> SortAsNormalQuest?
 int<PlayerCondition::ID> UseMinimalHeader?
-locstring Field_12_2_0_71601_000_lang?
-locstring Field_12_2_0_71601_001_lang?
-int Field_12_2_0_71601_002?
-int Field_12_2_0_71601_003?
-int Field_12_2_0_71601_004?
-int Field_12_2_0_71601_005?
-int Field_12_2_0_71601_006?
-int Field_12_2_0_71601_007?
-int Field_12_2_0_71601_008?
-int Field_12_2_0_71601_009?
-int Field_12_2_0_71601_010?
-int Field_12_2_0_71601_011?
-int Field_12_2_0_71601_012?
-int Field_12_2_0_71601_013?
+int ExpansionID?
 
 LAYOUT E317A3DC
 BUILD 2.5.1.38043, 2.5.1.38061, 2.5.1.38093, 2.5.1.38118, 2.5.1.38119, 2.5.1.38169, 2.5.1.38225, 2.5.1.38285, 2.5.1.38339, 2.5.1.38364, 2.5.1.38401, 2.5.1.38453, 2.5.1.38502, 2.5.1.38521, 2.5.1.38537, 2.5.1.38548, 2.5.1.38561, 2.5.1.38598, 2.5.1.38644, 2.5.1.38677, 2.5.1.38692, 2.5.1.38707, 2.5.1.38739, 2.5.1.38741, 2.5.1.38757, 2.5.1.38835, 2.5.1.38892, 2.5.1.38921, 2.5.1.38988, 2.5.1.39170, 2.5.1.39399, 2.5.1.39475, 2.5.1.39603, 2.5.1.39640
@@ -384,17 +371,17 @@ UseMinimalHeader<32>
 LAYOUT 9B795800
 BUILD 12.2.0.71601
 $noninline,id$ID<32>
-Field_12_2_0_71601_000_lang
-Field_12_2_0_71601_001_lang
-Field_12_2_0_71601_002<32>
-Field_12_2_0_71601_003<32>
-Field_12_2_0_71601_004<32>
-Field_12_2_0_71601_005<32>
-Field_12_2_0_71601_006<32>
-Field_12_2_0_71601_007<32>
-Field_12_2_0_71601_008<32>
-Field_12_2_0_71601_009<32>
-Field_12_2_0_71601_010<32>
-Field_12_2_0_71601_011<32>
-Field_12_2_0_71601_012<32>
-Field_12_2_0_71601_013<32>
+Title_lang
+Description_lang
+UiTextureKitID<32>
+RewardQuestID<32>
+Prerequisite<32>
+Stalled<32>
+Completed<32>
+OnlyStallIf<32>
+UiQuestDetailsThemeID<32>
+Flags<32>
+DisplayPriority<32>
+SortAsNormalQuest<32>
+UseMinimalHeader<32>
+ExpansionID<32>
