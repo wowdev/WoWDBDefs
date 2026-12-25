@@ -3,9 +3,6 @@ int ID
 int Type // lua WeeklyRewardChestThresholdType: 0: None, 1: MythicPlus (#completed), 2: RankedPVP (conquest points), 3: Raid (bosses), 4: AlsoReceive, 5: Concession
 int Index // for some reason, these are not unique. It appears that the *last* entry is used in game.
 int Threshold // prior to 34972, this column was hardcoded: by type and index: 1: [1, 5, 15], 2: [100, 150, 250], 3: [3, 7, 10]
-int Field_12_2_0_71330_000?
-int Field_12_2_0_71330_001?
-int Field_12_2_0_71330_002?
 int Field_12_2_0_71330_003?
 int Field_12_2_0_71330_004?
 
@@ -105,8 +102,8 @@ Index<32>
 LAYOUT 299CA7F4
 BUILD 12.2.0.71330, 12.2.0.71371, 12.2.0.71509, 12.2.0.71543, 12.2.0.71569, 12.2.0.71601
 $noninline,id$ID<32>
-Field_12_2_0_71330_000<8>
-Field_12_2_0_71330_001<32>
-Field_12_2_0_71330_002<32>
+Type<8>
+Threshold<32>
+Index<32>
 Field_12_2_0_71330_003<32>
 Field_12_2_0_71330_004<32>

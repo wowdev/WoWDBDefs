@@ -3,7 +3,7 @@ int ID
 int MilestoneSeason?
 int<Achievement::ID> AllianceAchievementID?
 int<Achievement::ID> HordeAchievementID?
-int Field_12_2_0_71269_003?
+int<Faction::ID> JourneyFactionID?
 
 LAYOUT C8DCB4C5, CEFB693B
 BUILD 9.1.0.38312, 9.1.0.38394, 9.1.0.38511, 9.1.0.38524
@@ -112,4 +112,4 @@ $noninline,id$ID<32>
 MilestoneSeason<32>
 AllianceAchievementID<32>
 HordeAchievementID<32>
-Field_12_2_0_71269_003<32>
+JourneyFactionID<32>

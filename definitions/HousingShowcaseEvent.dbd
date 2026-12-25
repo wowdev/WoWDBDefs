@@ -2,7 +2,7 @@ COLUMNS
 int ID
 locstring Title_lang?
 locstring Description_lang?
-int Field_12_2_0_71269_002?
+int<WorldStateExpression::ID> WorldStateExpressionID?
 int Field_12_2_0_71269_003?
 
 LAYOUT 1FFD9794
@@ -10,5 +10,5 @@ BUILD 12.2.0.71269, 12.2.0.71330, 12.2.0.71371, 12.2.0.71509, 12.2.0.71543, 12.2
 $noninline,id$ID<32>
 Title_lang
 Description_lang
-Field_12_2_0_71269_002<32>
+WorldStateExpressionID<32>
 Field_12_2_0_71269_003<u8>
