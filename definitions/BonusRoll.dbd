@@ -4,7 +4,7 @@ int CurrencyCost
 int<CurrencyTypes::ID> CurrencyTypesID
 int<JournalEncounter::ID> JournalEncounterID
 int<JournalInstance::ID> JournalInstanceID
-int Field_12_0_5_66330_004?
+int<Item::ID> ItemID?
 
 LAYOUT F7A194FA, 0ED811D4
 BUILD 10.0.0.43342
@@ -126,4 +126,4 @@ CurrencyTypesID<u32>
 CurrencyCost<u32>
 JournalEncounterID<u32>
 JournalInstanceID<u32>
-Field_12_0_5_66330_004<u32>
+ItemID<u32>
